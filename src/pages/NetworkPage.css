@@ -1,0 +1,55 @@
+.network-tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 20px;
+}
+.network-tab {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  transition: all 0.15s;
+}
+.network-tab:hover { color: var(--text-primary); }
+.network-tab.active { color: var(--text-primary); border-bottom-color: var(--text-primary); }
+
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
+.user-card { overflow: visible; }
+.user-card-banner {
+  height: 56px;
+  background: linear-gradient(135deg, #0A66C2, #004182);
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+}
+.user-card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 0 16px 16px;
+}
+.user-card-avatar { margin-top: -28px; border: 3px solid white !important; }
+.user-card-name {
+  font-weight: 700;
+  font-size: 14px;
+  text-align: center;
+  color: var(--text-primary);
+  margin-top: 4px;
+}
+.user-card-name:hover { text-decoration: underline; }
+
+.requests-list { display: flex; flex-direction: column; gap: 10px; }
+.request-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+}
